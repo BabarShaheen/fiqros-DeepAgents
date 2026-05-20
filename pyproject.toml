@@ -1,0 +1,11 @@
+[project]
+name = "my-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "copilotkit>=0.1.89",
+    "deepagents>=0.6.2",
+    "langchain-openai>=1.2.1",
+]
